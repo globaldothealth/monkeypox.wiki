@@ -5,7 +5,7 @@ Table 1. Frequently checked source reporting by country
 
 Country | Source | Frequency | Comment
 -- | -- | -- | --
-France | [Sante publique](https://www.santepubliquefrance.fr/recherche/#search=monkeypox) | 
+France | [Sante publique](https://www.santepubliquefrance.fr/les-actualites) | 
 Germany | [RKI](https://www.rki.de/DE/Content/InfAZ/A/Affenpocken/Ausbruch-2022-Situation-Deutschland.html) | 
 Spain | [Ministerio de Sanidad](https://www.sanidad.gob.es/en/profesionales/saludPublica/ccayes/alertasActual/alertaMonkeypox/home.htm) | Tuesday and Friday | 
 Switzerland | [FOPH](https://www.bag.admin.ch/bag/en/home/krankheiten/ausbrueche-epidemien-pandemien/aktuelle-ausbrueche-epidemien/affenpocken.html#573159143) | 
