@@ -1,0 +1,12 @@
+Welcome to the monkeypox wiki!
+
+
+Table 1. Frequently checked official source reporting by country
+
+Country | Source | Frequency | Comment
+-- | -- | -- | --
+France | [Sante publique](https://www.santepubliquefrance.fr/recherche/#search=monkeypox) | 
+Germany | [RKI](https://www.rki.de/DE/Content/InfAZ/A/Affenpocken/Ausbruch-2022-Situation-Deutschland.html) | 
+Spain | [Ministerio de Sanidad](https://www.sanidad.gob.es/en/profesionales/saludPublica/ccayes/alertasActual/alertaMonkeypox/home.htm) | Tuesday and Friday | 
+Switzerland | [FOPH](https://www.bag.admin.ch/bag/en/home/krankheiten/ausbrueche-epidemien-pandemien/aktuelle-ausbrueche-epidemien/affenpocken.html#573159143) | 
+United Kingdom | [GOV.UK](https://www.gov.uk/government/publications/monkeypox-outbreak-epidemiological-overview/monkeypox-outbreak-epidemiological-overview-21-june-2022) | Tuesday and Friday | 
