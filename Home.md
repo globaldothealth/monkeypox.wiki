@@ -5,6 +5,7 @@ Table 1. Frequently checked source reporting by country
 
 Country | Source | Frequency | Comment
 -- | -- | -- | --
+All | [Wikipedia 2022 monkeypox outbreak](https://en.m.wikipedia.org/wiki/2022_monkeypox_outbreak#Cases_per_country_and_territory) | Daily 
 France | [Sante publique](https://www.santepubliquefrance.fr/les-actualites) | Tuesday, Weekly noted [2022-06-21](https://www.santepubliquefrance.fr/les-actualites/2022/cas-de-variole-du-singe-point-de-situation-au-21-juin-2022)
 Germany | [RKI](https://www.rki.de/DE/Content/InfAZ/A/Affenpocken/Ausbruch-2022-Situation-Deutschland.html) | 
 Spain | [Ministerio de Sanidad](https://www.sanidad.gob.es/en/profesionales/saludPublica/ccayes/alertasActual/alertaMonkeypox/home.htm) | Tuesday and Friday | 
