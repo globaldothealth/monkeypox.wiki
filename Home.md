@@ -9,6 +9,6 @@ All | [Wikipedia 2022 monkeypox outbreak](https://en.m.wikipedia.org/wiki/2022_m
 France | [Sante publique](https://www.santepubliquefrance.fr/les-actualites) | Tuesday, Weekly noted [2022-06-21](https://www.santepubliquefrance.fr/les-actualites/2022/cas-de-variole-du-singe-point-de-situation-au-21-juin-2022)
 Germany | [RKI](https://www.rki.de/DE/Content/InfAZ/A/Affenpocken/Ausbruch-2022-Situation-Deutschland.html) | 
 Spain | [Ministerio de Sanidad](https://www.sanidad.gob.es/en/profesionales/saludPublica/ccayes/alertasActual/alertaMonkeypox/home.htm) | Tuesday and Friday | 
-Switzerland | [FOPH](https://www.bag.admin.ch/bag/en/home/krankheiten/ausbrueche-epidemien-pandemien/aktuelle-ausbrueche-epidemien/affenpocken.html#573159143) | 
+Switzerland | [FOPH](https://www.bag.admin.ch/bag/en/home/krankheiten/ausbrueche-epidemien-pandemien/aktuelle-ausbrueche-epidemien/affenpocken.html#573159143) | Monday - Friday |
 United Kingdom | [GOV.UK](https://www.gov.uk/government/publications/monkeypox-outbreak-epidemiological-overview/monkeypox-outbreak-epidemiological-overview-21-june-2022) | Tuesday and Friday | 
 United States | [CDC](https://www.cdc.gov/poxvirus/monkeypox/response/2022/us-map.html) | Monday - Friday
