@@ -12,5 +12,5 @@ Germany | [RKI](https://www.rki.de/DE/Content/InfAZ/A/Affenpocken/Ausbruch-2022-
 Italy | [Ministero della Salute](https://www.salute.gov.it/portale/malattieInfettive/dettaglioSchedeMalattieInfettive.jsp?lingua=italiano&id=254&area=Malattie%20infettive&menu=indiceAZ&tab=1) | Tuesday and Friday |
 Spain | [Ministerio de Sanidad](https://www.sanidad.gob.es/en/profesionales/saludPublica/ccayes/alertasActual/alertaMonkeypox/home.htm) | Tuesday and Friday | 
 Switzerland | [FOPH](https://www.bag.admin.ch/bag/en/home/krankheiten/ausbrueche-epidemien-pandemien/aktuelle-ausbrueche-epidemien/affenpocken.html#573159143) | Monday - Friday |
-United Kingdom | [GOV.UK](https://www.gov.uk/government/publications/monkeypox-outbreak-epidemiological-overview/monkeypox-outbreak-epidemiological-overview-21-june-2022) | Tuesday and Friday | 
+United Kingdom | [GOV.UK](https://www.gov.uk/government/news/monkeypox-cases-confirmed-in-england-latest-updates) | Tuesday and Friday | 
 United States | [CDC](https://www.cdc.gov/poxvirus/monkeypox/response/2022/us-map.html) | Monday - Friday
