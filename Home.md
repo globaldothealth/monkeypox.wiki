@@ -7,10 +7,17 @@ Country | Source | Frequency | Comment
 -- | -- | -- | --
 Africa | [WHO Weekly Bulletin](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) | Weekly 
 All | [Wikipedia 2022 monkeypox outbreak](https://en.m.wikipedia.org/wiki/2022_monkeypox_outbreak#Cases_per_country_and_territory) | Daily
+Cameroon | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
+Central African Republic | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Canada | [Government of Canada](https://www.canada.ca/en/public-health/services/diseases/monkeypox.html) |  
+Democratic Republic of the Congo | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 France | [Sante publique](https://www.santepubliquefrance.fr/les-actualites) | Tuesday, Weekly noted [2022-06-21](https://www.santepubliquefrance.fr/les-actualites/2022/cas-de-variole-du-singe-point-de-situation-au-21-juin-2022)
 Germany | [RKI](https://www.rki.de/DE/Content/InfAZ/A/Affenpocken/Ausbruch-2022-Situation-Deutschland.html) | 
 Italy | [Ministero della Salute](https://www.salute.gov.it/portale/home.html), [Bulletin](https://www.salute.gov.it/portale/malattieInfettive/dettaglioSchedeMalattieInfettive.jsp?lingua=italiano&id=254&area=Malattie%20infettive&menu=indiceAZ&tab=1) | Tuesday and Friday |
+Liberia | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
+Nigeria | [Nigeria CDC](https://ncdc.gov.ng/diseases/sitreps/?cat=8&name=An%20Update%20of%20Monkeypox%20Outbreak%20in%20Nigeria) |  Weekly
+Republic of Congo | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
+Sierra Leone | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Spain | [Ministerio de Sanidad](https://www.sanidad.gob.es/en/profesionales/saludPublica/ccayes/alertasActual/alertaMonkeypox/home.htm) | Tuesday and Friday | 
 Switzerland | [FOPH](https://www.bag.admin.ch/bag/en/home/krankheiten/ausbrueche-epidemien-pandemien/aktuelle-ausbrueche-epidemien/affenpocken.html#573159143) | Monday - Friday |
 United Kingdom | [GOV.UK](https://www.gov.uk/government/news/monkeypox-cases-confirmed-in-england-latest-updates) | Tuesday and Friday | 
