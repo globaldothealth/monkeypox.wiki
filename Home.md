@@ -7,6 +7,7 @@ Country | Source | Frequency | Comment
 -- | -- | -- | --
 Africa | [WHO Weekly Bulletin](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) | Weekly 
 All | [Wikipedia 2022 monkeypox outbreak](https://en.m.wikipedia.org/wiki/2022_monkeypox_outbreak#Cases_per_country_and_territory) | Daily
+Belgium | [WIV-ESP](https://epidemio.wiv-isp.be/ID/Pages/MonkeyPox.aspx) | 
 Cameroon | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Central African Republic | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Canada | [Government of Canada](https://www.canada.ca/en/public-health/services/diseases/monkeypox.html) |  
