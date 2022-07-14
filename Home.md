@@ -27,6 +27,7 @@ Liberia | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/
 Luxembourg | [MOH](https://msan.gouvernement.lu/fr/actualites.html) |  Weekly, Friday
 Netherlands | [RIVM](https://www.rivm.nl/monkeypox-apenpokken) |  
 Nigeria | [Nigeria CDC](https://ncdc.gov.ng/diseases/sitreps/?cat=8&name=An%20Update%20of%20Monkeypox%20Outbreak%20in%20Nigeria) |  Weekly
+Portugal | [DGS](https://www.dgs.pt/em-destaque/informacao-semanal-sobre-infecao-humana-por-virus-monkeypox-n-001.aspx) |  Weekly
 Republic of Congo | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Sierra Leone | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Singapore | [MOH](https://www.moh.gov.sg/diseases-updates/monkeypox) |  | 
