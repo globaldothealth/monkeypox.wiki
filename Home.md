@@ -7,6 +7,7 @@ Country | Source | Frequency | Comment
 -- | -- | -- | --
 Africa | [WHO Weekly Bulletin](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) | Weekly 
 All | [Wikipedia 2022 monkeypox outbreak](https://en.m.wikipedia.org/wiki/2022_monkeypox_outbreak#Cases_per_country_and_territory) | Daily
+All | [Monkeypox Outbreak Global Map, CDC](https://www.cdc.gov/poxvirus/monkeypox/response/2022/world-map.html) | Daily
 Argentina | [MOH](https://www.argentina.gob.ar/salud) |
 Australia | [Government of Australia](https://www.health.gov.au/health-alerts/monkeypox-mpx/about) |
 Austria | [AGES](https://www.ages.at/mensch/krankheit/krankheitserreger-von-a-bis-z/affenpocken) |
