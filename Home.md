@@ -24,6 +24,7 @@ Nigeria | [Nigeria CDC](https://ncdc.gov.ng/diseases/sitreps/?cat=8&name=An%20Up
 Republic of Congo | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Sierra Leone | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Spain | [Ministerio de Sanidad](https://www.sanidad.gob.es/en/profesionales/saludPublica/ccayes/alertasActual/alertaMonkeypox/home.htm) | Tuesday and Friday | 
+Sweden | [Fohm](https://www.folkhalsomyndigheten.se/smittskydd-beredskap/utbrott/aktuella-utbrott/apkoppor-internationellt-maj-2022-/) |  | 
 Switzerland | [FOPH](https://www.bag.admin.ch/bag/en/home/krankheiten/ausbrueche-epidemien-pandemien/aktuelle-ausbrueche-epidemien/affenpocken.html#573159143) | Monday - Friday |
 United Kingdom | [GOV.UK](https://www.gov.uk/government/news/monkeypox-cases-confirmed-in-england-latest-updates) | Tuesday and Friday | 
 United States | [CDC](https://www.cdc.gov/poxvirus/monkeypox/response/2022/us-map.html) | Monday - Friday
