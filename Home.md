@@ -29,6 +29,7 @@ Luxembourg | [MOH](https://msan.gouvernement.lu/fr/actualites.html) |  Weekly, F
 Netherlands | [RIVM](https://www.rivm.nl/monkeypox-apenpokken) |  
 Nigeria | [Nigeria CDC](https://ncdc.gov.ng/diseases/sitreps/?cat=8&name=An%20Update%20of%20Monkeypox%20Outbreak%20in%20Nigeria) |  Weekly
 Peru | [DGE](https://www.dge.gob.pe/portalnuevo/vigilancia-epidemiologica/subsistema-de-vigilancia/zoonoticas/viruela-del-mono/) |  
+Peru | [Minsa Twitter](https://twitter.com/Minsa_Peru) |  
 Portugal | [DGS](https://www.dgs.pt/em-destaque/informacao-semanal-sobre-infecao-humana-por-virus-monkeypox-n-001.aspx) |  Weekly
 Republic of Congo | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Sierra Leone | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
