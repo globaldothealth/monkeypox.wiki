@@ -25,6 +25,7 @@ Germany | [GoogleSheet Tracker, Metadata](https://docs.google.com/spreadsheets/d
 Greece | [EODY](https://eody.gov.gr/category/deltia-typoy/) | Weekly, Thursday
 Israel | [MOH](https://www.gov.il/he/Departments/Guides/disease-monkeypox) | 
 Italy | [Ministero della Salute](https://www.salute.gov.it/portale/home.html), [Bulletin](https://www.salute.gov.it/portale/malattieInfettive/dettaglioSchedeMalattieInfettive.jsp?lingua=italiano&id=254&area=Malattie%20infettive&menu=indiceAZ&tab=1) | Tuesday and Friday |
+Italy| [GoogleSheet tracker, metadata](https://docs.google.com/spreadsheets/d/1_3f41fVeCj8Fy9yXEWLYtDzgyzBsRCTp--BOfUsGl8A/edit?usp=sharing) | 
 Liberia | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Luxembourg | [MOH](https://msan.gouvernement.lu/fr/actualites.html) |  Weekly, Friday
 Netherlands | [RIVM](https://www.rivm.nl/monkeypox-apenpokken) |  
