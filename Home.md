@@ -34,6 +34,7 @@ Peru | [DGE](https://www.dge.gob.pe/portalnuevo/vigilancia-epidemiologica/subsis
 Peru | [Minsa Twitter](https://twitter.com/Minsa_Peru) |  
 Portugal | [DGS](https://www.dgs.pt/em-destaque/informacao-semanal-sobre-infecao-humana-por-virus-monkeypox-n-001.aspx) |  Weekly
 Republic of Congo | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
+Romania | [MOH Press Releases](https://www.ms.ro/comunicate/) |  
 Sierra Leone | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Singapore | [MOH](https://www.moh.gov.sg/diseases-updates/monkeypox) |  | 
 Spain | [Ministerio de Sanidad](https://www.sanidad.gob.es/en/profesionales/saludPublica/ccayes/alertasActual/alertaMonkeypox/home.htm) | Tuesday and Friday | 
