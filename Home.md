@@ -33,6 +33,7 @@ Mexico | [Secretary of Health](https://www.gob.mx/salud) |
 Netherlands | [RIVM](https://www.rivm.nl/monkeypox-apenpokken) |  
 Nigeria | [Nigeria CDC](https://ncdc.gov.ng/diseases/sitreps/?cat=8&name=An%20Update%20of%20Monkeypox%20Outbreak%20in%20Nigeria) |  Weekly
 Peru | [DGE](https://www.dge.gob.pe/portalnuevo/vigilancia-epidemiologica/subsistema-de-vigilancia/zoonoticas/viruela-del-mono/) |  
+Peru | [DGE Dashboard](https://www.dge.gob.pe/sala-monkeypox/) |  
 Peru | [Minsa Twitter](https://twitter.com/Minsa_Peru) |  
 Portugal | [DGS](https://www.dgs.pt/em-destaque/informacao-semanal-sobre-infecao-humana-por-virus-monkeypox-n-001.aspx) |  Weekly
 Puerto Rico | [Department of Health](https://www.salud.gov.pr/) |  
