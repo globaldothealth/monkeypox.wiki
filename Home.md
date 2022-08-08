@@ -18,6 +18,7 @@ Cameroon | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks
 Central African Republic | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Canada | [Government of Canada](https://www.canada.ca/en/public-health/services/diseases/monkeypox.html) |  
 Chile | [Ministerio de Salud](https://www.minsal.cl/casos-confirmados-viruela-del-mono/) | Tuesday and Friday 
+Colombia | [INS](https://www.ins.gov.co/Noticias/Paginas/Enfermedades-emergentes.aspx) |  
 Democratic Republic of the Congo | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Denmark | [Statens Serum Institut](https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud/internationalt-udbrud-af-abekopper) |  
 France | [Sante publique](https://www.santepubliquefrance.fr/les-actualites) | Tuesday, Weekly noted [2022-06-21](https://www.santepubliquefrance.fr/les-actualites/2022/cas-de-variole-du-singe-point-de-situation-au-21-juin-2022)
