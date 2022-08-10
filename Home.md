@@ -10,7 +10,7 @@ All | [Wikipedia 2022 monkeypox outbreak](https://en.m.wikipedia.org/wiki/2022_m
 All | [CDC Monkeypox Outbreak Global Map](https://www.cdc.gov/poxvirus/monkeypox/response/2022/world-map.html) | Daily
 All | [WHO Global Situation Update](https://worldhealthorg.shinyapps.io/mpx_global/) | 
 Americas | [PAHO](https://shiny.pahobra.org/monkeypox/) | 
-Argentina | [MOH](https://www.argentina.gob.ar/salud) |
+Argentina | [MOH](https://www.argentina.gob.ar/salud/viruela-simica) |
 Australia | [Government of Australia](https://www.health.gov.au/health-alerts/monkeypox-mpx/about) |
 Austria | [AGES](https://www.ages.at/mensch/krankheit/krankheitserreger-von-a-bis-z/affenpocken) |
 Belgium | [WIV-ESP](https://epidemio.wiv-isp.be/ID/Pages/MonkeyPox.aspx) | 
