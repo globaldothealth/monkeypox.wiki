@@ -14,7 +14,7 @@ Argentina | [MOH](https://www.argentina.gob.ar/salud/viruela-simica) |
 Australia | [Government of Australia](https://www.health.gov.au/health-alerts/monkeypox-mpx/about) |
 Austria | [AGES](https://www.ages.at/mensch/krankheit/krankheitserreger-von-a-bis-z/affenpocken) |
 Belgium | [WIV-ESP](https://epidemio.wiv-isp.be/ID/Pages/MonkeyPox.aspx) | 
-Brazil | [MOH](https://www.gov.br/saude/pt-br/composicao/svs/resposta-a-emergencias/sala-de-situacao-de-saude/sala-de-situacao-de-monkeypox/atualizacao-dos-casos-no-brasil) |  | Case cards, Situation reports
+Brazil | [MOH](https://www.gov.br/saude/pt-br/composicao/svs/resposta-a-emergencias/coes/monkeypox/atualizacao-dos-casos?b_start:int=20) |  | Case cards, Situation reports
 Cameroon | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Central African Republic | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Canada | [Government of Canada](https://www.canada.ca/en/public-health/services/diseases/monkeypox.html) |  
