@@ -22,6 +22,7 @@ Chile | [Ministerio de Salud](https://www.minsal.cl/casos-confirmados-viruela-de
 Colombia | [INS](https://www.ins.gov.co/Noticias/Paginas/Enfermedades-emergentes.aspx) |  
 Democratic Republic of the Congo | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Denmark | [Statens Serum Institut](https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud/internationalt-udbrud-af-abekopper) |  
+Europe | [ECDC](https://www.ecdc.europa.eu/en/monkeypox-outbreak) |  
 France | [Sante publique](https://www.santepubliquefrance.fr/les-actualites) | Tuesday, Weekly noted [2022-06-21](https://www.santepubliquefrance.fr/les-actualites/2022/cas-de-variole-du-singe-point-de-situation-au-21-juin-2022)
 Germany | [RKI](https://www.rki.de/DE/Content/InfAZ/A/Affenpocken/Ausbruch-2022-Situation-Deutschland.html) | 
 Germany | [GoogleSheet Tracker, Metadata](https://docs.google.com/spreadsheets/d/1p-_ufMx6F5ol32MFfes2vPVYzKWYiovxgCnHxEIpQOE/edit?usp=sharing) | 
