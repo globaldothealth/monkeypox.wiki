@@ -32,7 +32,7 @@ Italy | [Ministero della Salute](https://www.salute.gov.it/portale/home.html), [
 Italy| [GoogleSheet tracker, metadata](https://docs.google.com/spreadsheets/d/1_3f41fVeCj8Fy9yXEWLYtDzgyzBsRCTp--BOfUsGl8A/edit?usp=sharing) | 
 Liberia | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Luxembourg | [MOH](https://msan.gouvernement.lu/fr/actualites.html) |  Weekly, Friday
-Mexico | [Secretary of Health](https://www.gob.mx/salud) |  
+Mexico | [Secretary of Health](https://www.gob.mx/salud/documentos/informes-semanales-para-la-vigilancia-epidemiologica-de-viruela-simica-en-mexico) |  
 Netherlands | [RIVM](https://www.rivm.nl/monkeypox-apenpokken) |  
 Nigeria | [Nigeria CDC](https://ncdc.gov.ng/diseases/sitreps/?cat=8&name=An%20Update%20of%20Monkeypox%20Outbreak%20in%20Nigeria) |  Weekly
 Peru | [DGE](https://www.dge.gob.pe/portalnuevo/vigilancia-epidemiologica/subsistema-de-vigilancia/zoonoticas/viruela-del-mono/) |  
