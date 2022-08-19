@@ -6,6 +6,7 @@ Table 1. Frequently checked source reporting by country
 Country | Source | Frequency | Comment
 -- | -- | -- | --
 Africa | [WHO Weekly Bulletin](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) | Weekly 
+Africa | [Africa CDC, Outbreak Brief](https://africacdc.org/) | Weekly 
 All | [Wikipedia 2022 monkeypox outbreak](https://en.m.wikipedia.org/wiki/2022_monkeypox_outbreak#Cases_per_country_and_territory) | Daily
 All | [CDC Monkeypox Outbreak Global Map](https://www.cdc.gov/poxvirus/monkeypox/response/2022/world-map.html) | Daily
 All | [WHO Global Situation Update](https://worldhealthorg.shinyapps.io/mpx_global/) | 
