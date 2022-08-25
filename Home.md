@@ -38,6 +38,7 @@ Luxembourg | [MOH](https://msan.gouvernement.lu/fr/actualites.html) |  Weekly, F
 Mexico | [Secretary of Health](https://www.gob.mx/salud/documentos/informes-semanales-para-la-vigilancia-epidemiologica-de-viruela-simica-en-mexico) |  
 Netherlands | [RIVM](https://www.rivm.nl/monkeypox-apenpokken) |  
 Nigeria | [Nigeria CDC](https://ncdc.gov.ng/diseases/sitreps/?cat=8&name=An%20Update%20of%20Monkeypox%20Outbreak%20in%20Nigeria) |  Weekly
+Panama | [Minsa](https://www.minsa.gob.pa/) |  
 Peru | [DGE](https://www.dge.gob.pe/portalnuevo/vigilancia-epidemiologica/subsistema-de-vigilancia/zoonoticas/viruela-del-mono/) |  
 Peru | [DGE Dashboard](https://www.dge.gob.pe/sala-monkeypox/) |  
 Peru | [Minsa Twitter](https://twitter.com/Minsa_Peru) |  
