@@ -56,3 +56,4 @@ Sweden | [Fohm](https://www.folkhalsomyndigheten.se/smittskydd-beredskap/utbrott
 Switzerland | [FOPH](https://www.bag.admin.ch/bag/en/home/krankheiten/ausbrueche-epidemien-pandemien/aktuelle-ausbrueche-epidemien/affenpocken.html#573159143) | Monday - Friday |
 United Kingdom | [GOV.UK](https://www.gov.uk/government/news/monkeypox-cases-confirmed-in-england-latest-updates) | Tuesday and Friday | 
 United States | [CDC](https://www.cdc.gov/poxvirus/monkeypox/response/2022/us-map.html) | Monday - Friday
+Uruguay | [MSP Twitter](https://twitter.com/MSPUruguay) |  
