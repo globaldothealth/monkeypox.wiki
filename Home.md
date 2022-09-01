@@ -21,6 +21,7 @@ Central African Republic | [WHO Africa](https://www.afro.who.int/health-topics/d
 Canada | [Government of Canada](https://www.canada.ca/en/public-health/services/diseases/monkeypox.html) |  
 Chile | [Ministerio de Salud](https://www.minsal.cl/casos-confirmados-viruela-del-mono/) | Tuesday and Friday 
 Colombia | [INS](https://www.ins.gov.co/Noticias/Paginas/Enfermedades-emergentes.aspx) |  
+Cuba | [MOH](https://salud.msp.gob.cu/category/principal-es/) |  
 Democratic Republic of the Congo | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Denmark | [Statens Serum Institut](https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud/internationalt-udbrud-af-abekopper) |  
 Ecuador | [Gobierno del Encuentro](https://www.salud.gob.ec/category/comunicamos/noticias/noticias-destacadas-noticias/) |  
