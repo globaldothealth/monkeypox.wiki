@@ -29,6 +29,7 @@ France | [Sante publique](https://www.santepubliquefrance.fr/les-actualites) | T
 Germany | [RKI](https://www.rki.de/DE/Content/InfAZ/A/Affenpocken/Ausbruch-2022-Situation-Deutschland.html) | 
 Germany | [GoogleSheet Tracker, Metadata](https://docs.google.com/spreadsheets/d/1p-_ufMx6F5ol32MFfes2vPVYzKWYiovxgCnHxEIpQOE/edit?usp=sharing) | 
 Greece | [EODY](https://eody.gov.gr/category/deltia-typoy/) | Weekly, Thursday
+Guatemala | [MOH](https://prensa.gob.gt/comunicado) | 
 Hungary | [NNK](https://www.nnk.gov.hu/index.php) | 
 Ireland | [HPSC](https://www.hpsc.ie/news/) | 
 Israel | [MOH](https://www.gov.il/he/Departments/Guides/disease-monkeypox) | 
