@@ -44,7 +44,7 @@ Panama | [Minsa](https://www.minsa.gob.pa/) |
 Peru | [DGE](https://www.dge.gob.pe/portalnuevo/vigilancia-epidemiologica/subsistema-de-vigilancia/zoonoticas/viruela-del-mono/) |  
 Peru | [DGE Dashboard](https://www.dge.gob.pe/sala-monkeypox/) |  
 Peru | [Minsa Twitter](https://twitter.com/Minsa_Peru) |  
-Portugal | [DGS](https://www.dgs.pt/em-destaque/informacao-semanal-sobre-infecao-humana-por-virus-monkeypox-n-001.aspx) |  Weekly
+Portugal | [DGS](https://www.dgs.pt/publicacoes/destaques.aspx) |  Weekly
 Puerto Rico | [Department of Health](https://www.salud.gov.pr/) |  
 Republic of Congo | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Romania | [MOH Press Releases](https://www.ms.ro/comunicate/) |  
