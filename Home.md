@@ -25,6 +25,7 @@ Colombia | [INS](https://www.ins.gov.co/Noticias/Paginas/Enfermedades-emergentes
 Cuba | [MOH](https://salud.msp.gob.cu/category/principal-es/) |  
 Democratic Republic of the Congo | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Denmark | [Statens Serum Institut](https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud/internationalt-udbrud-af-abekopper) |  
+Dominican Republic | [MOH](https://www.msp.gob.do/web/) |  
 Ecuador | [Gobierno del Encuentro](https://www.salud.gob.ec/category/comunicamos/noticias/noticias-destacadas-noticias/) |  
 Europe | [ECDC](https://www.ecdc.europa.eu/en/monkeypox-outbreak) |  
 Finland | [MOH](https://thl.fi/en/web/thlfi-en/-/vaccines-to-prevent-monkeypox-have-arrived-in-finland-those-who-have-been-exposed-can-be-vaccinated) | 
