@@ -27,6 +27,7 @@ Democratic Republic of the Congo | [WHO Africa](https://www.afro.who.int/health-
 Denmark | [Statens Serum Institut](https://www.ssi.dk/sygdomme-beredskab-og-forskning/sygdomsudbrud/internationalt-udbrud-af-abekopper) |  
 Dominican Republic | [MOH](https://www.msp.gob.do/web/) |  
 Ecuador | [Gobierno del Encuentro](https://www.salud.gob.ec/category/comunicamos/noticias/noticias-destacadas-noticias/) |  
+El Salvador | [MOH Twitter](https://twitter.com/SaludSV) | 
 Europe | [ECDC](https://www.ecdc.europa.eu/en/monkeypox-outbreak) |  
 Finland | [MOH](https://thl.fi/en/web/thlfi-en/-/vaccines-to-prevent-monkeypox-have-arrived-in-finland-those-who-have-been-exposed-can-be-vaccinated) | 
 France | [Sante publique](https://www.santepubliquefrance.fr/les-actualites) | Tuesday, Weekly noted [2022-06-21](https://www.santepubliquefrance.fr/les-actualites/2022/cas-de-variole-du-singe-point-de-situation-au-21-juin-2022)
