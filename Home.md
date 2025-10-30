@@ -43,6 +43,7 @@ Italy| [GoogleSheet tracker, metadata](https://docs.google.com/spreadsheets/d/1_
 Jamaica | [MOH](https://www.moh.gov.jm/updates/press-releases/) |  
 Liberia | [WHO Africa](https://www.afro.who.int/health-topics/disease-outbreaks/outbreaks-and-other-emergencies-updates) |  Weekly
 Luxembourg | [MOH](https://msan.gouvernement.lu/fr/actualites.html) |  Weekly, Friday
+Malaysia | [MOH](https://www.moh.gov.my/) |  
 Mexico | [Secretary of Health](https://www.gob.mx/salud/documentos/informes-semanales-para-la-vigilancia-epidemiologica-de-viruela-simica-en-mexico) |  
 Netherlands | [RIVM](https://www.rivm.nl/monkeypox-apenpokken) |  
 Nigeria | [Nigeria CDC](https://ncdc.gov.ng/diseases/sitreps/?cat=8&name=An%20Update%20of%20Monkeypox%20Outbreak%20in%20Nigeria) |  Weekly
